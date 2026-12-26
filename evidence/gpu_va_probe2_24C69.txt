@@ -1,0 +1,21 @@
+--- wrap 0x8000:
+surface id=155 alloc=0x10000 wrapLen=0x8000
+  +0x00000000 : OK   = 0x00000000
+  +0x00007ff0 : OK   = 0x00000000
+  +0x00008000 : FAULT (Caused GPU Address Fault Error (0000000b:kIOGPUCommandBufferCallbackErrorPageFault))
+  +0x00008004 : FAULT (Caused GPU Address Fault Error (0000000b:kIOGPUCommandBufferCallbackErrorPageFault))
+  +0x00010000 : FAULT (Ignored (for causing prior/excessive GPU errors) (00000004:kIOGPUCommandBufferCallbackErrorSubmissionsIgnored))
+  +0x00010000 : FAULT (Ignored (for causing prior/excessive GPU errors) (00000004:kIOGPUCommandBufferCallbackErrorSubmissionsIgnored))
+  +0x00020000 : FAULT (Ignored (for causing prior/excessive GPU errors) (00000004:kIOGPUCommandBufferCallbackErrorSubmissionsIgnored))
+  +0x00100000 : FAULT (Ignored (for causing prior/excessive GPU errors) (00000004:kIOGPUCommandBufferCallbackErrorSubmissionsIgnored))
+
+--- wrap 0x10000:
+surface id=155 alloc=0x10000 wrapLen=0x10000
+  +0x00000000 : OK   = 0x00000000
+  +0x0000fff0 : OK   = 0x00000000
+  +0x00010000 : FAULT (Caused GPU Address Fault Error (0000000b:kIOGPUCommandBufferCallbackErrorPageFault))
+  +0x00010004 : FAULT (Caused GPU Address Fault Error (0000000b:kIOGPUCommandBufferCallbackErrorPageFault))
+  +0x00020000 : FAULT (Ignored (for causing prior/excessive GPU errors) (00000004:kIOGPUCommandBufferCallbackErrorSubmissionsIgnored))
+  +0x00010000 : FAULT (Ignored (for causing prior/excessive GPU errors) (00000004:kIOGPUCommandBufferCallbackErrorSubmissionsIgnored))
+  +0x00020000 : FAULT (Ignored (for causing prior/excessive GPU errors) (00000004:kIOGPUCommandBufferCallbackErrorSubmissionsIgnored))
+  +0x00100000 : FAULT (Ignored (for causing prior/excessive GPU errors) (00000004:kIOGPUCommandBufferCallbackErrorSubmissionsIgnored))

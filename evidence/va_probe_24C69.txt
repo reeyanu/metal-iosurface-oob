@@ -1,0 +1,23 @@
+surface id=155 alloc=0x10000
+  +0x00000000 : OK   = 0x00000000
+  +0x0000fff0 : OK   = 0x00000000
+  +0x00010000 : FAULT (Caused GPU Address Fault Error (0000000b:kIOGPUCommandBufferCallbackErrorPageFault))
+  +0x00010004 : FAULT (Caused GPU Address Fault Error (0000000b:kIOGPUCommandBufferCallbackErrorPageFault))
+  +0x00014000 : FAULT (Ignored (for causing prior/excessive GPU errors) (00000004:kIOGPUCommandBufferCallbackErrorSubmissionsIgnored))
+  +0x00020000 : FAULT (Ignored (for causing prior/excessive GPU errors) (00000004:kIOGPUCommandBufferCallbackErrorSubmissionsIgnored))
+  +0x00040000 : FAULT (Ignored (for causing prior/excessive GPU errors) (00000004:kIOGPUCommandBufferCallbackErrorSubmissionsIgnored))
+  +0x00080000 : FAULT (Ignored (for causing prior/excessive GPU errors) (00000004:kIOGPUCommandBufferCallbackErrorSubmissionsIgnored))
+  +0x00100000 : FAULT (Ignored (for causing prior/excessive GPU errors) (00000004:kIOGPUCommandBufferCallbackErrorSubmissionsIgnored))
+  +0x00140000 : FAULT (Ignored (for causing prior/excessive GPU errors) (00000004:kIOGPUCommandBufferCallbackErrorSubmissionsIgnored))
+  +0x00200000 : FAULT (Ignored (for causing prior/excessive GPU errors) (00000004:kIOGPUCommandBufferCallbackErrorSubmissionsIgnored))
+  +0x00400000 : FAULT (Ignored (for causing prior/excessive GPU errors) (00000004:kIOGPUCommandBufferCallbackErrorSubmissionsIgnored))
+  +0x00800000 : FAULT (Ignored (for causing prior/excessive GPU errors) (00000004:kIOGPUCommandBufferCallbackErrorSubmissionsIgnored))
+  +0x01000000 : FAULT (Ignored (for causing prior/excessive GPU errors) (00000004:kIOGPUCommandBufferCallbackErrorSubmissionsIgnored))
+  +0x02000000 : FAULT (Ignored (for causing prior/excessive GPU errors) (00000004:kIOGPUCommandBufferCallbackErrorSubmissionsIgnored))
+  +0x04000000 : FAULT (Ignored (for causing prior/excessive GPU errors) (00000004:kIOGPUCommandBufferCallbackErrorSubmissionsIgnored))
+  +0x08000000 : FAULT (Ignored (for causing prior/excessive GPU errors) (00000004:kIOGPUCommandBufferCallbackErrorSubmissionsIgnored))
+  +0x10000000 : FAULT (Ignored (for causing prior/excessive GPU errors) (00000004:kIOGPUCommandBufferCallbackErrorSubmissionsIgnored))
+  +0x20000000 : FAULT (Ignored (for causing prior/excessive GPU errors) (00000004:kIOGPUCommandBufferCallbackErrorSubmissionsIgnored))
+  +0x40000000 : FAULT (Ignored (for causing prior/excessive GPU errors) (00000004:kIOGPUCommandBufferCallbackErrorSubmissionsIgnored))
+  +0x80000000 : FAULT (Ignored (for causing prior/excessive GPU errors) (00000004:kIOGPUCommandBufferCallbackErrorSubmissionsIgnored))
+EXIT=0

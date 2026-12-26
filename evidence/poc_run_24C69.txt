@@ -1,0 +1,11 @@
+[POC] device iPhone12,1 / Darwin 27.3.0
+[POC] GPU: Apple A13 GPU
+[POC] f1: id=155 alloc=0x65536 planes=1
+[POC] f1 wrapped, gpuAddr=0x1500080000
+[POC] spray done: 32 victims + ctrl
+[POC] window scan: 0 readable, 15 faulted, 0 nonzero dwords
+[POC] window first dwords: 00000000 00000000 00000000 00000000
+[POC] OOB RW at +0x18000: no readback (channel dead or unmapped)
+[POC] 
+[POC] === channel dead on this build ===
+EXIT=3
