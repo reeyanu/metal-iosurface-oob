@@ -12,7 +12,7 @@
  * at a single PT page), including their physical addresses.
  *
  * This PoC:
- *   Step 1  amplified window (same XML as gpu_oob_a17pro.m)
+ *   Step 1  amplified window
  *   Step 2  locate the live PT page by diffing the window around a
  *           fresh allocation (cbuf) — records entry index + current
  *           phys (leak of a live physical address)
