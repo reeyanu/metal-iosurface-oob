@@ -15,8 +15,6 @@ and an M1 Pro mac (26.6.2). Fixed build: iPhone 11, iOS 27.3b2 24C5049f. There t
 mapping ends exactly at the buffer length and the first read past it gives
 `kIOGPUCommandBufferCallbackErrorPageFault`, see `evidence/`.
 
-The PoC here only reads. The original bug is an OOB access, so writes were
-possible too, but that part stays out of this repo.
 
 ## more
 
