@@ -13,7 +13,7 @@
  * clang -arch arm64 -isysroot $(xcrun --sdk iphoneos --show-sdk-path) \
  *   -miphoneos-version-min=17.0 -fobjc-arc \
  *   -framework Metal -framework IOSurface -framework Foundation \
- *   -framework CoreFoundation -O2 -o poc metal_oob_read_poc.m
+ *   -framework CoreFoundation -O2 -o poc poc.m
  */
 
 #import <Foundation/Foundation.h>
