@@ -1,7 +1,7 @@
 /*
- * metal_oob_read_poc.m
+ * poc.m
  *
- * OOB read, fixed in iOS 27.3 (24C69).
+ * OOB read, fixed in iOS 27.3.
  * IOSurface with compressed tiles and an inflated header region gets a
  * GPU VA window much larger than its 64k allocation. Reading past the
  * MTLBuffer length from a compute shader returns adjacent GPU memory.
