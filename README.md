@@ -16,7 +16,24 @@ mapping ends exactly at the buffer length and the first read past it gives
 `kIOGPUCommandBufferCallbackErrorPageFault`, see `evidence/`.
 
 The PoC here only reads. The original bug is an OOB access, so writes to GPU were
-possible too, but that part stays out of this repo. 
+possible too, but that part stays out of this repo.
+
+## more
+
+- `poc/gpu_oob_poc.m` — full read/write: raw OOB probes past the buffer end, page
+  scan, cross-object write from the surface into a neighboring `MTLBuffer`
+  (verified from GPU and CPU), controlled 16-dword write. All writes are restored
+  before exit.
+- `poc/gpu_pt_redirect_poc.m` — the window also maps the live GPU page-table pages
+  of the calling process' own context. Diffs the window around a fresh allocation
+  to find the PT page (leaks a live physical address), then overwrites the PTE with
+  physical addresses from neighboring PT pages and pushes GPU traffic through the
+  redirected mapping. Shows display artifacts and `gpuEvent` / `BIF0 page fault`
+  reports at attacker-chosen addresses. PTE restored after each redirect, GPU
+  restarts cleanly, no panic. Confirmed on iPhone 15 Pro, iOS 26.1.
+
+Turning the PT redirect into kernel read/write is an open problem. If you get
+there, report it to Apple.
 
 ## build
 
